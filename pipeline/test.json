@@ -4,6 +4,7 @@
 		"activities": [
 			{
 				"name": "Copy data1",
+				"description": "this is a new changed description for checking feature1_renee branch.",
 				"type": "Copy",
 				"dependsOn": [],
 				"policy": {
